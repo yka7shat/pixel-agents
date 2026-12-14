@@ -1,3 +1,33 @@
+# Torovia (fork of pixel-agents)
+
+## What we're building
+
+A 2D pixel-art office (Terraria-style side view, cute fantasy characters) where AI agents work as a marketing team. First users: indie game devs. Long-term vision: a "lens" over AI agents where each task is a room you can zoom into, and a shared office that co-founders can view together.
+
+## About the owner
+
+I don't code. Explain every change in 1–3 plain-English sentences. No jargon without a one-line definition.
+
+## How to work
+
+- Plan before coding. For anything bigger than a small fix, show the plan and wait for my OK.
+- Small steps only. Each step must be testable by me in under 2 minutes. Tell me exactly how to test it.
+- Commit after each step that works, with a clear message. Never commit broken code.
+- Never claim something works unless you ran it or I confirmed it. Say "untested" if you haven't.
+- Never use sudo. Ask before changing files outside this project.
+
+## Licenses
+
+- This is MIT. Keep the original LICENSE and copyright notice.
+- You may borrow code from other MIT projects (claude-office, basriayaz/pixel-office, Claw3D) as long as you keep their notice.
+- Never copy code from GPL projects (e.g. outworked). Using their ideas is fine.
+
+---
+
+## Original pixel-agents notes
+
+The rest of this file is the original pixel-agents developers' reference, kept unchanged. The Torovia rules above take priority.
+
 # Pixel Agents — Compressed Reference
 
 Pixel art office where AI agents (Claude Code terminals today, any tool tomorrow) become animated characters. Ships as a **VS Code extension** and an **`npx pixel-agents` standalone CLI** from the same source tree.
